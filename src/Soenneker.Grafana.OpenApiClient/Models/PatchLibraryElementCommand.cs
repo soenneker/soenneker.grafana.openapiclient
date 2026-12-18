@@ -49,7 +49,7 @@ namespace Soenneker.Grafana.OpenApiClient.Models
         public string FolderUid { get => _explicitNullValueFolderUid; set { _explicitNullValueFolderUid = value; AdditionalData?.Remove("folderUid"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("folderUid"); else _explicitNullProperties?.Remove("folderUid"); } }
         private string _explicitNullValueFolderUid = default!;
 #endif
-        /// <summary>Kind of element to create, Use 1 for library panels or 2 for c.Description:- 1 - library panels</summary>
+        /// <summary>Kind of library element to update. Use 1 for a library panel.</summary>
         public long? Kind { get => _explicitNullValueKind; set { _explicitNullValueKind = value; AdditionalData?.Remove("kind"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("kind"); else _explicitNullProperties?.Remove("kind"); } }
         private long? _explicitNullValueKind = default!;
         /// <summary>The JSON model for the library element.</summary>
@@ -82,7 +82,7 @@ namespace Soenneker.Grafana.OpenApiClient.Models
         public string Uid { get => _explicitNullValueUid; set { _explicitNullValueUid = value; AdditionalData?.Remove("uid"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("uid"); else _explicitNullProperties?.Remove("uid"); } }
         private string _explicitNullValueUid = default!;
 #endif
-        /// <summary>Version of the library element you are updating.</summary>
+        /// <summary>Current version of the library element. Use result.version from GET /api/library-elements/{uid}.</summary>
         public long? Version { get => _explicitNullValueVersion; set { _explicitNullValueVersion = value; AdditionalData?.Remove("version"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("version"); else _explicitNullProperties?.Remove("version"); } }
         private long? _explicitNullValueVersion = default!;
         /// <summary>

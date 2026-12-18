@@ -19043,6 +19043,10 @@
         }
       },
       "PatchLibraryElementCommand": {
+        "required": [
+          "kind",
+          "version"
+        ],
         "type": "object",
         "properties": {
           "folderId": {
@@ -19070,7 +19074,7 @@
           },
           "version": {
             "type": "integer",
-            "description": "Version of the library element you are updating.",
+            "description": "Current version of the library element. Use result.version from GET /api/library-elements/{uid}.",
             "format": "int64"
           }
         },
@@ -24853,7 +24857,7 @@
           1
         ],
         "type": "integer",
-        "description": "Kind of element to create, Use 1 for library panels or 2 for c.\nDescription:\n- 1 - library panels",
+        "description": "Kind of library element to update. Use 1 for a library panel.",
         "format": "int64"
       },
       "PatchPrefsCmdTheme": {
@@ -29375,6 +29379,26 @@
           "items": {
             "$ref": "#/components/schemas/TestTemplatesResult"
           }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/components/schemas/TestTemplatesWarning"
+          },
+          "description": "Warnings are non-fatal. A warned template still renders and appears in Results."
+        }
+      }
+    },
+    "TestTemplatesWarning": {
+      "type": "object",
+      "properties": {
+        "message": {
+          "type": "string",
+          "description": "Message describes the problem and how to fix it."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the template definition the warning applies to."
         }
       }
     },
