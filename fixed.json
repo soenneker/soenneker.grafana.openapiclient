@@ -23584,13 +23584,6 @@
           "$ref": "#/components/schemas/UserToken"
         }
       },
-      "CalculateDashboardDiffResponseResponseContent": {
-        "type": "array",
-        "items": {
-          "type": "integer",
-          "format": "uint8"
-        }
-      },
       "ContentResponseResponseContent": {
         "type": "array",
         "items": {
@@ -25672,16 +25665,6 @@
           }
         }
       },
-      "calculateDashboardDiffResponse": {
-        "description": "(empty)",
-        "content": {
-          "application/json": {
-            "schema": {
-              "$ref": "#/components/schemas/CalculateDashboardDiffResponseResponseContent"
-            }
-          }
-        }
-      },
       "cloudMigrationCreateTokenResponse": {
         "description": "(empty)",
         "content": {
@@ -27704,22 +27687,6 @@
         }
       },
       "description": "Config defines the internal representation of a cache configuration, including fields not set by the API caller"
-    },
-    "CalculateDiffTarget": {
-      "type": "object",
-      "properties": {
-        "dashboardId": {
-          "type": "integer",
-          "format": "int64"
-        },
-        "unsavedDashboard": {
-          "$ref": "#/components/schemas/CalculateDiffTargetUnsavedDashboard"
-        },
-        "version": {
-          "type": "integer",
-          "format": "int64"
-        }
-      }
     },
     "ConfFloat64": {
       "type": "number",
@@ -30110,13 +30077,6 @@
         "$ref": "#/components/schemas/UserToken"
       }
     },
-    "CalculateDashboardDiffResponseResponse": {
-      "type": "array",
-      "items": {
-        "type": "integer",
-        "format": "uint8"
-      }
-    },
     "ContentResponseResponse": {
       "type": "array",
       "items": {
@@ -30912,9 +30872,6 @@
       "additionalProperties": {
         "type": "string"
       }
-    },
-    "CalculateDiffTargetUnsavedDashboard": {
-      "type": "object"
     },
     "ExternalAlertmanagerConfigTemplateFilesProperty": {
       "type": "object",
